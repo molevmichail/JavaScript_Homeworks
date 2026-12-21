@@ -3,6 +3,7 @@ function func(...args) {
 
     const next = (...more) => func(total, ...more);
     next.valueOf = () => total;
+    next.toString = () => String(total);
     next[Symbol.for('nodejs.util.inspect.custom')] = () => total;
 
     return next;
