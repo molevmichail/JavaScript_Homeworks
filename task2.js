@@ -1,4 +1,3 @@
-
 function StrToObject(str) {
 
     const keys = str.split('.');
