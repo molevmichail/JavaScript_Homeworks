@@ -1,4 +1,4 @@
-function StrToObject(str) {
+function strToObject(str) {
 
     const keys = str.split('.');
 
@@ -15,4 +15,4 @@ function StrToObject(str) {
 
 const str = 'one.two.three.four.five';
 
-console.dir(StrToObject(str), { depth: null });
+console.dir(strToObject(str), { depth: null });
