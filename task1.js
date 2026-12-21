@@ -9,4 +9,4 @@ function func(...args) {
     return next;
 }
 
-console.log(func(2)(3)(5));
+console.log(`${func(2)(3)(5)}`);
